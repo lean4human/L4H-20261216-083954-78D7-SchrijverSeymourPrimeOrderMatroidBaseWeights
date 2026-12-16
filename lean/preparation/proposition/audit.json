@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The prime two is included, and the bound is then at most two.",
+      "clause": "prime",
+      "conclusion": "The bound is the minimum of the prime and the rank term.",
+      "definitions": "Prime has the usual meaning for natural numbers.",
+      "dependencies": "Uses the residues modulo the prime as a finite type.",
+      "hypotheses": "The extra instance only says that the number is not zero.",
+      "nonvacuity": "Every prime gives instances with many matroids.",
+      "quantifiers": "The theorem is asked for every prime number.",
+      "scope_and_credit": "The paper and the page both assume a prime order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An empty preimage has rank zero and adds nothing.",
+      "clause": "group",
+      "conclusion": "The ranks are taken for the preimages of all residues.",
+      "definitions": "Each element of the ground set has one residue as weight.",
+      "dependencies": "Uses the additive group of residues modulo the prime.",
+      "hypotheses": "No condition is placed on the weights.",
+      "nonvacuity": "Weights that are all equal are a possible choice.",
+      "quantifiers": "The weight map is an arbitrary map to the residues.",
+      "scope_and_credit": "The page uses the same group and the same map.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A matroid of rank zero has the empty base with sum zero.",
+      "clause": "sums",
+      "conclusion": "Equal sums of different bases are counted once.",
+      "definitions": "A base is a base in the sense of Mathlib matroids.",
+      "dependencies": "Uses finite sums over the elements of a base.",
+      "hypotheses": "The ground set is finite, so every base is a finite set.",
+      "nonvacuity": "Every matroid has a base, so the set is not empty.",
+      "quantifiers": "The set contains the weight sum of every base.",
+      "scope_and_credit": "The page defines the set of sums in the same way.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For two free elements of weight zero both sides are one.",
+      "clause": "bound",
+      "conclusion": "The number of sums is at least the minimum of prime and rank term.",
+      "definitions": "The rank term adds the ranks of the preimages and one, less the rank.",
+      "dependencies": "The proof uses induction on the rank and Cauchy and Davenport.",
+      "hypotheses": "The ground set of the matroid is the whole finite type.",
+      "nonvacuity": "Two parallel classes give the bound of Cauchy and Davenport.",
+      "quantifiers": "The inequality is asked for every matroid and weight map.",
+      "scope_and_credit": "Theorem 2.1 on page 282 has exactly this inequality.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4c26de1f0aebcaf8f9955eab70599cca94d182087dfec4906eba6f5d02de5458",
+  "repository": "lean4human/L4H-20261216-083954-78D7-SchrijverSeymourPrimeOrderMatroidBaseWeights",
+  "reviewer_operation": "site-review-BQE-4vfsY7EUreBodFtCN1tcO60XChr3m2v0g0QisZA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The page says that Schrijver and Seymour prove a generalization of the theorem of Cauchy and Davenport to matroids. The target is this theorem as it stands in the cited paper, for every finite matroid, every prime and every weight map, with the term one minus the rank that the page leaves out. The literal formula of the page has its own row.",
+  "source_digest": "c020ca585be9348d673ee9acc7f10703f077f307ddad1fd0c2797a77b1801875",
+  "target_id": "proposition"
+}
