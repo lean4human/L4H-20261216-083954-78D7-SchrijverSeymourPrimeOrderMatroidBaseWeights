@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "4a00523dfb86d305f46a4ef09280a5d44561e3fa43de88c53280e7064764df06",
-      "source": {
-        "revision": "b58cbe47a53a2aa14e49b2b684b1dd183fd25352",
-        "path": "README.md",
-        "sha256": "c020ca585be9348d673ee9acc7f10703f077f307ddad1fd0c2797a77b1801875",
-        "authors": [
-          "Alexander Schrijver",
-          "Paul D. Seymour"
-        ],
-        "locator": "Open Problem Garden, node 369, Discussion, cited Schrijver and Seymour Theorem 2.1",
-        "prior_credit": "Alexander Schrijver and Paul D. Seymour prove the prime-order inequality in Theorem 2.1 of their paper on spanning trees of different weights."
-      },
       "reading": {
         "en": {
           "statement": "Let $M$ be a finite matroid on $E$, let $p$ be prime, and let $w:E\\to\\mathbb Z_p$. If $S$ is the set of distinct base weight sums, then $|S|\\ge \\min\\{p,\\,1-r(M)+\\sum_{g\\in\\mathbb Z_p} r(w^{-1}(g))\\}$.",
@@ -36,7 +23,44 @@
           "title": "Schrijver 和 Seymour 的素数阶拟阵基权和下界",
           "value": "该定理把 Cauchy–Davenport 和集下界推广到有限拟阵的基权和集。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At rank zero the singleton empty-base sum satisfies the bound with equality. At rank one the correction vanishes. The free rank-two matroid with zero weights satisfies the corrected bound with equality.",
+        "correspondence": {
+          "conclusion": "Let $M$ be a finite matroid on $E$, let $p$ be prime, and let $w:E\\to\\mathbb Z_p$. If $S$ is the set of distinct base weight sums, then $|S|\\ge \\min\\{p,\\,1-r(M)+\\sum_{g\\in\\mathbb Z_p} r(w^{-1}(g))\\}$.",
+          "correspondence": "Prime modulus implies the extra nonzero instance. Extended finite ranks convert exactly to natural numbers. Splitting any base by weights shows that the sum of the fiber ranks dominates the total rank, so natural subtraction agrees with the printed integer expression in the original paper.",
+          "definitions": "The sum on the right visits every residue. Each summand is the finite rank of the preimage of that residue. The set on the left counts distinct sums of weights of matroid bases.",
+          "hypotheses": "The matroid has finite ground set. The weight map assigns an arbitrary residue to each element. The rank of an empty weight fiber is zero.",
+          "reviewer": "site-review-BQE-4vfsY7EUreBodFtCN1tcO60XChr3m2v0g0QisZA",
+          "scope": "The archive names the authors and refers to their proved matroid generalization. The exact corrected expression is taken from the written proof in the cited original theorem. The inventory keeps the literal Garden display at its own locator.",
+          "source_statement": "Let $M$ be a finite matroid on $E$, let $p$ be prime, and let $w:E\\to\\mathbb Z_p$. If $S$ is the set of distinct base weight sums, then $|S|\\ge \\min\\{p,\\,1-r(M)+\\sum_{g\\in\\mathbb Z_p} r(w^{-1}(g))\\}$."
+        },
+        "dependencies": "Mathlib implements finite matroid rank and prime residue arithmetic. Theorem 2.1 of Schrijver and Seymour proves the inequality by induction on rank using Cauchy–Davenport.",
+        "domains": "All finite ground types, matroids supported on the whole ground, prime moduli and residue-valued weights are allowed.",
+        "evidence": {
+          "audit_sha256": "fce1cb1de859ec83c0ca22bdbba78869504870f3019588213963b1e8d7e4d0a8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4c26de1f0aebcaf8f9955eab70599cca94d182087dfec4906eba6f5d02de5458"
+        },
+        "nonvacuity": "Two rank-one parallel classes with arbitrary nonempty sets of weights give Cauchy–Davenport. The class sizes and residue weights can vary independently.",
+        "preparer": "site-publication-b58cbe47a53a2aa14e49b2b684b1dd183fd25352",
+        "reviewer": "site-review-BQE-4vfsY7EUreBodFtCN1tcO60XChr3m2v0g0QisZA",
+        "source_sha256": "c020ca585be9348d673ee9acc7f10703f077f307ddad1fd0c2797a77b1801875",
+        "target_digest": "4a00523dfb86d305f46a4ef09280a5d44561e3fa43de88c53280e7064764df06"
+      },
+      "source": {
+        "authors": [
+          "Alexander Schrijver",
+          "Paul D. Seymour"
+        ],
+        "locator": "Open Problem Garden, node 369, Discussion, cited Schrijver and Seymour Theorem 2.1",
+        "path": "README.md",
+        "prior_credit": "Alexander Schrijver and Paul D. Seymour prove the prime-order inequality in Theorem 2.1 of their paper on spanning trees of different weights.",
+        "revision": "b58cbe47a53a2aa14e49b2b684b1dd183fd25352",
+        "sha256": "c020ca585be9348d673ee9acc7f10703f077f307ddad1fd0c2797a77b1801875"
+      },
+      "state": "ready",
+      "target_digest": "4a00523dfb86d305f46a4ef09280a5d44561e3fa43de88c53280e7064764df06"
     }
   }
 }
